@@ -1,0 +1,17 @@
+{
+  "id": "release-2-4",
+  "title": "AetherDB 2.4 Release Notes",
+  "source": "releases/2.4",
+  "timestamp": "2026-03-01T00:00:00Z",
+  "tags": ["release", "2.4"],
+  "sections": [
+    {
+      "heading": "Highlights",
+      "text": "AetherDB 2.4 adds an adaptive query cache. Cold-start query latency dropped by 37% in the release benchmark."
+    },
+    {
+      "heading": "Deprecations",
+      "text": "The v1 wire protocol is deprecated and will be removed on 2026-09-01. Clients must migrate to the v2 wire protocol before that date."
+    }
+  ]
+}

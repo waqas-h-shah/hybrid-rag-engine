@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "availability-slo",
+      "question": "What is the published monthly availability target for AetherDB production clusters?",
+      "gold_document_ids": ["aetherdb_overview"],
+      "gold_phrases": ["99.95%"]
+    },
+    {
+      "id": "severity-response",
+      "question": "What is the support response time for severity-1 incidents?",
+      "gold_document_ids": ["aetherdb_overview"],
+      "gold_phrases": ["fifteen minutes"]
+    },
+    {
+      "id": "consistency-model",
+      "question": "Which consistency model does AetherDB use for multi-region writes?",
+      "gold_document_ids": ["query_engine"],
+      "gold_phrases": ["serializable snapshot isolation"]
+    },
+    {
+      "id": "hnsw-ef-search",
+      "question": "What is the default ef_search for the HNSW index?",
+      "gold_document_ids": ["query_engine"],
+      "gold_phrases": ["default ef_search of 128"]
+    },
+    {
+      "id": "optimizer-refresh",
+      "question": "How often are table statistics refreshed?",
+      "gold_document_ids": ["query_engine"],
+      "gold_phrases": ["refreshed every ten minutes"]
+    },
+    {
+      "id": "encryption-at-rest",
+      "question": "How does AetherDB encrypt data at rest?",
+      "gold_document_ids": ["security_compliance"],
+      "gold_phrases": ["AES-256-GCM"]
+    },
+    {
+      "id": "key-rotation",
+      "question": "How often are data-encryption keys rotated through the managed KMS?",
+      "gold_document_ids": ["security_compliance"],
+      "gold_phrases": ["rotated every 90 days"]
+    },
+    {
+      "id": "eu-residency",
+      "question": "Where does European customer data reside?",
+      "gold_document_ids": ["security_compliance"],
+      "gold_phrases": ["eu-central residency region"]
+    },
+    {
+      "id": "audit-retention",
+      "question": "How long are audit logs retained?",
+      "gold_document_ids": ["security_compliance"],
+      "gold_phrases": ["retained for 400 days"]
+    },
+    {
+      "id": "backup-frequency",
+      "question": "How often do full backups run?",
+      "gold_document_ids": ["operations"],
+      "gold_phrases": ["Full backups run every 6 hours"]
+    },
+    {
+      "id": "failover-time",
+      "question": "How fast does automatic failover complete when the coordinator lease expires?",
+      "gold_document_ids": ["operations"],
+      "gold_phrases": ["under 30 seconds"]
+    },
+    {
+      "id": "compaction-window",
+      "question": "When does storage compaction run?",
+      "gold_document_ids": ["operations"],
+      "gold_phrases": ["02:00-04:00 UTC"]
+    },
+    {
+      "id": "cold-start",
+      "question": "By how much did cold-start query latency drop in the AetherDB 2.4 release benchmark?",
+      "gold_document_ids": ["release-2-4"],
+      "gold_phrases": ["dropped by 37%"]
+    },
+    {
+      "id": "wire-protocol",
+      "question": "When will the v1 wire protocol be removed?",
+      "gold_document_ids": ["release-2-4"],
+      "gold_phrases": ["removed on 2026-09-01"]
+    },
+    {
+      "id": "synchronous-replicas",
+      "question": "How many synchronous replicas does each shard keep?",
+      "gold_document_ids": ["capacity_planning"],
+      "gold_phrases": ["two synchronous replicas"]
+    }
+  ]
+}

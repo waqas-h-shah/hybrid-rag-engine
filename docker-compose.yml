@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      HYBRID_RAG_EMBEDDING_PROVIDER: ${HYBRID_RAG_EMBEDDING_PROVIDER:-hash}
+      HYBRID_RAG_GENERATOR: ${HYBRID_RAG_GENERATOR:-template}
+      HYBRID_RAG_VECTOR_STORE: ${HYBRID_RAG_VECTOR_STORE:-memory}
+      HYBRID_RAG_QDRANT_URL: ${HYBRID_RAG_QDRANT_URL:-http://qdrant:6333}
+      HYBRID_RAG_PRELOAD_CORPUS: ${HYBRID_RAG_PRELOAD_CORPUS:-1}
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    profiles: ["qdrant"]
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:

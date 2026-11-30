@@ -1,0 +1,9 @@
+AetherDB operations runbook
+
+Full backups run every 6 hours. Point-in-time recovery covers 35 days.
+
+Automatic failover completes in under 30 seconds when the coordinator lease expires.
+
+Storage compaction runs in the 02:00-04:00 UTC window. Do not schedule restores during that window.
+
+The admin API returns clusters in pages of 50.
